@@ -1,4 +1,4 @@
-UMD Ebook Batch Converter
+UMD Ebook Batch Converter(For windows 10 or 11)
 
 本程式根據linpinger的umd2txt新增更簡單易懂的執行介面，讓不會使用命令提示字元的使用者能更直覺的操作，原始程式的連結：https://github.com/linpinger/umd2txt?tab=readme-ov-file
 
